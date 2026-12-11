@@ -475,12 +475,12 @@ template:
       - name: "AirMonitor2 TVOC ug"
         unique_id: "airmonitor2_tvoc_ug"
         unit_of_measurement: "µg/m³"
+        device_class: volatile_organic_compounds
         state: '{{ (states("sensor.airmonitor2_etvoc") | float(0) * 1000) | round(0) }}'
-        attributes:
-          device_class: volatile_organic_compounds
       - name: "efekta_smart_aq_box_tvoc_ug"
         unique_id: "efekta_smart_aq_box_tvoc_ug"
         unit_of_measurement: "µg/m³"
+        device_class: volatile_organic_compounds
         state: >
           {% set x = states('sensor.efekta_smart_aq_box_voc_index') | float(0) %}
           {{ ((
@@ -492,8 +492,6 @@ template:
                 0.000000000007215 * x**5
               ) * 1000) | round(0) 
           }}
-        attributes:
-          device_class: volatile_organic_compounds
       - name: "SNMP Router Download Speed"
         unique_id: snmp_router_download_speed
         unit_of_measurement: "Mbit/s"
