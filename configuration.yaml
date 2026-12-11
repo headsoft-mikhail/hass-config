@@ -422,6 +422,7 @@ template:
             (
               states('sensor.home_assistant_supervisor_cpu_percent') | float(0) +
               states('sensor.home_assistant_core_cpu_percent') | float(0) +
+              states('sensor.argonone_v3_active_linear_cooling_cpu_percent') | float(0) +
               states('sensor.zigbee2mqtt_cpu_percent') | float(0) +
               states('sensor.mosquitto_broker_cpu_percent') | float(0) +
               states('sensor.matter_server_cpu_percent') | float(0) +
@@ -435,6 +436,7 @@ template:
         attributes:
           HA_Core: "{{ states('sensor.home_assistant_core_cpu_percent') }}"
           HA_Supervisor: "{{ states('sensor.home_assistant_supervisor_cpu_percent') }}"
+          ArgonOneCooling: "{{ states('sensor.argonone_v3_active_linear_cooling_cpu_percent') }}"
           Zigbee2mqtt: "{{ states('sensor.zigbee2mqtt_cpu_percent') }}"
           Mosqitto_broker: "{{ states('sensor.mosquitto_broker_cpu_percent') }}"
           Matter_Server: "{{ states('sensor.matter_server_cpu_percent') }}"
@@ -451,6 +453,7 @@ template:
             (
               states('sensor.home_assistant_core_memory_percent') | float(0) +
               states('sensor.home_assistant_supervisor_memory_percent') | float(0) +
+              states('sensor.argonone_v3_active_linear_cooling_memory_percent') | float(0) +
               states('sensor.zigbee2mqtt_memory_percent') | float(0) +
               states('sensor.mosquitto_broker_memory_percent') | float(0) +
               states('sensor.matter_server_memory_percent') | float(0) +
@@ -464,6 +467,7 @@ template:
         attributes:
           HA_Core: "{{ states('sensor.home_assistant_core_memory_percent')  }}"
           HA_Supervisor: "{{ states('sensor.home_assistant_supervisor_memory_percent')  }}"
+          ArgonOneCooling: "{{ states('sensor.argonone_v3_active_linear_cooling_memory_percent') }}"
           Zigbee2mqtt: "{{ states('sensor.zigbee2mqtt_memory_percent')  }}"
           Mosqitto_broker: "{{ states('sensor.mosquitto_broker_memory_percent')  }}"
           Matter_Server: "{{ states('sensor.matter_server_memory_percent') }}"
