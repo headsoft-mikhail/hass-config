@@ -16,9 +16,6 @@
 
 - HA: http://homeassistant.local:8123, локальная сеть.
 - Браузер агента использует отдельную учётную запись; управление устройствами и изменения требуют согласования по [AGENTS.md](../AGENTS.md).
-- HA-MCP работает внутри Core. Общий Read Only Mode включён; Codex использует локальный Streamable HTTP порт 9584 и endpoint `/readonly`.
-- Подключение Codex хранится в пользовательском `~/.codex/config.toml`; секретный URL вне Git.
-- Webhook HA-MCP включён, авторизация — Home Assistant OAuth. Прямой локальный порт использует секретный путь. Стартовое уведомление отключено. File & YAML Tools не установлены.
 - Скилл `home-assistant-best-practices` установлен в пользовательском каталоге Codex.
 - Studio Code Server открывает `/config` в Restricted Mode.
 - Advanced SSH & Web Terminal установлен; подключение с Mac не проверено.
@@ -85,7 +82,6 @@
 | Custom Features for Home Assistant Cards | 4.11.3 |
 | EcoFlowCloud | v1.7.2 |
 | Gismeteo | 3.1.0 |
-| HA-MCP — Manage Home Assistant with AI | v9.1.2 |
 | Horizon Card | v1.5.3 |
 | Hourly Weather Card | 7.2.0 |
 | layout-card | v2.4.7 |
