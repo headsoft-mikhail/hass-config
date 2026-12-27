@@ -81,6 +81,8 @@ filter:
     - binary_sensor.drying_machine_activity
     # loggia
     - switch.fireplace_plug
+    - switch.loggia_bright_light
+    - switch.loggia_socket
     - switch.oasis_power
     - climate.oasis
     - climate.loggia_heat_floor
@@ -425,6 +427,14 @@ entity_config:
     name: Камин
     room: Балкон
     type: devices.types.thermostat
+  switch.loggia_bright_light:
+    name: Яркий свет
+    room: Балкон
+    type: devices.types.light.ceiling
+  switch.loggia_socket:
+    name: Розетка на балконе
+    room: Кладовка
+    type: devices.types.socket
   switch.oasis_power:
     name: Вентиляция
     room: Балкон

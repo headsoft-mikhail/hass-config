@@ -1399,6 +1399,33 @@ views:
         cards:
           - square: false
             type: grid
+            columns: 1
+            cards:
+              - type: grid
+                square: false
+                cards:
+                  - type: custom:mushroom-entity-card
+                    entity: switch.loggia_bright_light
+                    name: Яркий свет
+                    icon_color: yellow
+                    tap_action:
+                      action: toggle
+                    icon: mdi:lightbulb-group
+                  - type: custom:mushroom-entity-card
+                    entity: switch.loggia_socket
+                    name: Розетка
+                    icon_color: red
+                    tap_action:
+                      action: toggle
+                  - type: custom:mushroom-entity-card
+                    entity: switch.fireplace_plug
+                    icon: mdi:fireplace
+                    icon_color: red
+                    name: Камин
+                    tap_action:
+                      action: toggle
+          - square: false
+            type: grid
             cards:
               - type: custom:mushroom-entity-card
                 entity: switch.oasis_power
@@ -1434,13 +1461,6 @@ views:
                       action: none
                     hold_action:
                       action: more-info
-                  - type: custom:mushroom-entity-card
-                    entity: switch.fireplace_plug
-                    icon: mdi:fireplace
-                    icon_color: red
-                    name: Камин
-                    tap_action:
-                      action: toggle
     header:
       card:
         type: markdown

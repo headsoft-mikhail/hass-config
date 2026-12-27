@@ -368,6 +368,8 @@
   filter:
     include_entities:
       - switch.fireplace_plug
+      - switch.loggia_bright_light
+      - switch.loggia_socket
       - switch.oasis_power
       - climate.loggia_heat_floor
       - sensor.loggia_temperature
@@ -375,6 +377,11 @@
   entity_config:
     switch.fireplace_plug:
       name: Камин
+      type: outlet
+    switch.loggia_bright_light:
+      name: Яркий свет
+    switch.loggia_socket:
+      name: Розетка
       type: outlet
     switch.oasis_power:
       name: Вентиляция
