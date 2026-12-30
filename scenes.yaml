@@ -4,6 +4,8 @@
   entities:
     switch.living_room_bright_light:
       state: 'off'
+    switch.living_room_behind_sofa_socket:
+      state: 'off'
     switch.kitchen_dinner_table:
       state: 'off'
     switch.kitchen_led_light:
